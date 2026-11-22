@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /**
  * autoprefixer 在现行 browserslist 下常为 `backdrop-filter` 省略 `-webkit-backdrop-filter`，
  * 静态检测（如 Edge Tools compat-api）仍要求写入前缀。在压缩前补上一致的前缀声明。
@@ -131,6 +132,11 @@ const config = {
     normalizeBackdropFilter,
     require('postcss-minify'),
   ],
+=======
+/** @type {import('postcss-load-config').Config} */
+const config = {
+  plugins: [require('autoprefixer'), require('@tailwindcss/postcss'), require('postcss-minify')],
+>>>>>>> 884ced41021768bed2bf7e03c14e0da9ce08e010
 };
 
 module.exports = config;
